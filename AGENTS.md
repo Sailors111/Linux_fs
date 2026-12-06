@@ -1,6 +1,6 @@
-# linux_fs开发指南
+# Linux_fs开发指南
 
-本文件适用于整个`linux_fs`仓库，源码路径均相对于仓库根目录。启动示例和构建命令见[README.md](README.md)。
+本文件适用于整个`Linux_fs`仓库，源码路径均相对于仓库根目录。启动示例和构建命令见[README.md](README.md)。
 
 ## 实现技术与C++语法约束
 

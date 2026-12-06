@@ -9,7 +9,7 @@
 ## 文件结构
 
 ```text
-linux_fs/
+Linux_fs/
 ├── README.md                     # 使用说明
 ├── AGENTS.md                     # 开发约束、命令行为和磁盘设计
 ├── .gitignore                    # 本项目的Git忽略规则
