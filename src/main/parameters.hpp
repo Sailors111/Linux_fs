@@ -1,0 +1,35 @@
+#pragma once
+
+const int BLOCK_SIZE = 1024;
+const int BLOCK_COUNT = 4096;
+const int DISK_BYTES = BLOCK_SIZE * BLOCK_COUNT;
+
+const int INODE_COUNT = 256;
+const int INODE_SIZE = 128;
+const int INODES_PER_BLOCK = BLOCK_SIZE / INODE_SIZE;
+const int SUPERBLOCK_ID = 0;
+const int INODE_BITMAP_BLOCK = 1;
+const int BLOCK_BITMAP_BLOCK = 2;
+const int INODE_TABLE_START = 3;
+const int DATA_START = INODE_TABLE_START + (INODE_COUNT + INODES_PER_BLOCK - 1) / INODES_PER_BLOCK;
+const int ROOT_INODE = 0;
+const int ADMIN_INODE = 1;
+const int HOME_INODE = 2;
+
+const int ADDRESS_BYTES = 2;
+const int DIRECT_COUNT = 8;
+const int MAX_FILE_BLOCKS = DIRECT_COUNT + BLOCK_SIZE / ADDRESS_BYTES;
+const int MAX_FILE_BYTES = MAX_FILE_BLOCKS * BLOCK_SIZE;
+const int NO_BLOCK = 0;
+const int TYPE_FILE = 1;
+const int TYPE_DIRECTORY = 2;
+
+const int NAME_BYTES = 30;
+const int DIRENT_SIZE = ADDRESS_BYTES + NAME_BYTES;
+const int FORMAT_VERSION = 1;
+const int FREE_INODES_OFFSET = 44;
+const int FREE_BLOCKS_OFFSET = 48;
+
+// 每层目录最多占 NAME_BYTES - 1 字节，加一个斜线。
+const int DIRECTORY_PATH_BYTES = 1 + INODE_COUNT * NAME_BYTES;
+const int HANDLE_LIMIT = INODE_COUNT;

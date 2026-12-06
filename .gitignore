@@ -1,0 +1,13 @@
+# Makefile 构建目录
+/build/
+
+# 默认磁盘、练习镜像、镜像锁和格式化临时文件
+disk.txt
+disk.txt.lock
+*.img
+*.img.lock
+.mkfs-??????
+
+# Python 测试字节码缓存
+__pycache__/
+*.pyc
